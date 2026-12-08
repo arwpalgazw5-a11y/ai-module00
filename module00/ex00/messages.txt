@@ -1,0 +1,130 @@
+MESSAGE 1
+- Tool used:ChatGPT
+- Original prompt: write me an email for my boss
+- Result:Of course! What would you like the email to your boss to be about?
+
+For example: requesting leave, explaining a problem, asking for a meeting, giving an update, or something else?
+
+I'll write it in professional English with a suitable subject line.
+- Improved prompt:I would like to draft an email to my manager, Marek. 
+As a project manager at Lumio—a 40-person company that manufactures lamps and lighting fixtures—
+I want to inquire about the upcoming relocation from Light City to Magrathea, which is scheduled to take place in five weeks. Specifically, I would like to ask about: 
+1. The detailed relocation schedule and timeline; 
+2. Who will cover the full costs of the relocation; 
+3. Whether there will be any time off during the transition; and 
+⁠4. Whether employees will be working from home.
+- Result:Dear Marek,
+
+I hope you are doing well.
+
+As the upcoming relocation of Lumio from Light City to Magrathea is scheduled to take place in five weeks, I would like to ask for some additional information to help us prepare for the transition.
+
+Could you please clarify the following points?
+
+1. **Relocation Schedule:** Could you provide a detailed schedule and timeline for the move?
+2. **Relocation Costs:** Who will be responsible for covering the full costs of the relocation?
+3. **Time Off:** Will employees be given any time off during the transition period?
+4. **Working from Home:** Will employees be expected to work from home during the relocation?
+
+Your clarification on these matters would be greatly appreciated and would help us plan accordingly.
+
+Thank you for your time and assistance.
+
+Best regards,
+
+Hala  
+Project Manager  
+Lumio
+- What made the difference:In the second AI template, we mentioned more details about the email so that the AI's response would be exactly as we see it.
+MESSAGE 2
+- Tool used:ChatGPT
+- Original prompt:dinner idea
+- Result:Dinner idea 🍽️
+
+Here are some simple dinner ideas:
+1. Chicken Alfredo pasta 🍝
+2. Chicken shawarma wraps 🌯
+3. Crispy chicken with fries 🍟
+4. Homemade pizza 🍕
+5. Grilled chicken with rice 🍗
+6. Tuna sandwich 🥪
+7. Potato and cheese omelette 🥔
+If you want something quick: Chicken wraps or an omelette are great choices!
+- Improved prompt:I’m looking for a dinner idea for myself, my partner, and two children (aged nine and six)—there are four of us in total. We live in a rented apartment in Light City on Ursa Minor Beta. I need a meal that is age-appropriate for the children. Since my partner and I are moving in five weeks—as our company, Lumio, is relocating its headquarters to the planet Magrathea—I need a quick, easy-to-prepare meal that can be made amidst all the moving boxes. Ideally, it should take no more than 30 minutes and use simple, readily available ingredients.
+- Result:Since you're busy preparing for the move, I'd recommend easy homemade chicken wraps! They're quick, family-friendly, and require very little clean Easy chicken wraps
+
+Ingredients
+- 4 large tortillas
+- 2 chicken breasts, cut into small pieces
+- 1 tomato, chopped
+- Lettuce
+- Grated cheese
+- 2 tablespoons mayonnaise or yogurt
+- A little olive oil
+- Mild seasoning (salt, paprika)
+Preparation
+1. Cut the chicken into small pieces.
+2. Cook in a pan with olive oil and seasoning for 10–12 minutes, until fully cooked.
+3. Warm the tortillas.
+4. Add chicken, lettuce, tomato, cheese and mayonnaise.
+5. Fold the tortillas and serve.
+Why this is a good choice:
+- Easy for children aged 6 and 9 to eat.
+- No complicated cooking equipment needed.
+- Ingredients are easy to find.
+- Minimal dishes to wash.
+- Everyone can customize their own wrap.
+My suggestion: Serve with cucumber sticks or fruit on the side for a simple family dinner! 🍽️
+- What made the difference:What made the difference in the answer was the inclusion of additional details, such as the number of individuals and their ages, an upcoming relocation, and the time available for preparation.
+MESSAGE 3
+- Tool used:ChatGPT
+- Original prompt:explain pensions
+- Result:## **What is a pension?**
+
+A **pension** is money that a person receives after they retire from working.
+
+When people work, they may contribute some money from their salary to a pension fund. Their employer may also contribute money. Over time, this money helps provide them with income when they stop working.
+
+### **How does a pension work?**
+
+1. **While working:** You receive a salary and contribute some money towards your pension.
+2. **Saving over time:** The money builds up in a pension fund.
+3. **Retirement:** When you reach retirement age and meet the required conditions, you can start receiving pension payments.
+4. **After retirement:** The pension helps you pay for everyday expenses, such as food, housing and bills.
+
+### **Types of pensions**
+
+- **State pension:** Provided by the government, depending on the country's rules and eligibility.
+- **Workplace pension:** Arranged through an employer, with contributions from the employee and sometimes the employer.
+- **Private pension:** A retirement savings plan that someone arranges independently.
+
+### **Simple example**
+
+Imagine:
+
+- Sara works for 30 years.
+- Every month, she and her employer contribute money to her pension.
+- When Sara retires, she receives regular pension payments to help cover her living expenses.
+
+### **Why are pensions important?**
+
+- Provide financial support after retirement.
+- Reduce dependence on family members.
+- Help people maintain financial stability.
+- Provide greater security in old age.
+
+**In simple words:** A pension is money saved or provided during your working life to support you financially when you retire.
+- Improved prompt:I would like to explain the concept of pensions to my nine-year-old child, who is asking why his grandmother doesn’t work. I need an explanation that is simple, gentle, and uses age-appropriate language, including an example to make it easy to understand—all while keeping the explanation brief..
+- Result:🌟 What is a Pension? (For Kids)
+Imagine Grandma worked for many years when she was younger. Every month, she saved a little money from her salary, and sometimes her workplace added some money too.
+
+Now Grandma is older and has stopped working. Instead of going to work every day, she receives a pension, which is money she gets regularly to help her pay for things she needs, like food, clothes, and bills.
+
+Here's an example:
+
+Imagine you save some of your pocket money every week in a piggy bank. When you want to buy a toy later, you can use the money you saved!
+
+A pension is a little like that, but for grown-ups saving for the time when they stop working.
+
+❤️ So, Grandma doesn't need to go to work anymore because her pension helps support her while she enjoys her retirement!
+- What made the difference:The second answer provided by the AI ​​was easy for the child to understand, as it was presented in a simplified way suited to his age.
