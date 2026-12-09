@@ -1,5 +1,5 @@
-[First Name Last Name, e.g., Arthur Dent]
-[Flat Address, Light City, Ursa Minor Beta]
+Arthur Dent
+42 Nebula Street, Flat 3B, Light City, Ursa Minor Beta
 
 Vogsphere Lettings
 Office 4812-B, Administrative Tower
@@ -9,11 +9,11 @@ Sent by: Recorded delivery with acknowledgement of receipt
 
 Subject: Notice to terminate tenancy agreement (File no. VG-27-004812) – One-month reduced notice period
 
-Light City, [Day Month] 7419
+Light City, 15 October 7419
 
 Dear Sir or Madam,
 
-I am writing to formally give notice to terminate the tenancy agreement signed on 20 August 7412 (effective 1 September 7412) for the unfurnished main residence located at [Flat Address, Light City, Ursa Minor Beta] (flat, 4 main rooms, 78 m², with cellar no. 12), referenced under file no. VG-27-004812.
+I am writing to formally give notice to terminate the tenancy agreement signed on 20 August 7412 (effective 1 September 7412) for the unfurnished main residence located at 42 Nebula Street, Flat 3B, Light City, Ursa Minor Beta (flat, 4 main rooms, 78 m², with cellar no. 12), referenced under file no. VG-27-004812.
 
 Pursuant to Articles L-210, L-212, and L-213 of the Housing Code of the Galactic Union, I am entitled to a reduced notice period of one (1) month on two independent grounds:
 1. Employer relocation (Article L-213, 2°): My employer, Lumio, is relocating its headquarters from Light City (Ursa Minor Beta) to Magrathea, and I am relocating with the company. Please find enclosed the official relocation certificate from my employer as proof.
@@ -25,7 +25,6 @@ Please contact me to arrange a mutually convenient date and time to carry out th
 
 Yours faithfully,
 
-[Signature]
-[First Name Last Name]
+Arthur Dent
 
 Enclosure: Employer relocation certificate (Lumio)
